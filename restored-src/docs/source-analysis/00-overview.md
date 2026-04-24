@@ -91,3 +91,5 @@ restored-src/
 | [execution-flow.md](deep-dive/execution-flow.md) | 端到端执行流程 (启动 → 输入 → API → 工具 → 渲染) |
 | [skill-system.md](deep-dive/skill-system.md) | Skill 系统 (发现/加载/注册/执行/设计哲学) |
 | [prompt-system.md](deep-dive/prompt-system.md) | Prompt 系统 (分层架构/组装流水线/缓存策略/条件变体/安全指令) |
+| [context-engineering.md](deep-dive/context-engineering.md) | Context Engineering (分层模型/附件/压缩/记忆/多 Agent 隔离/缓存保护) |
+| [memory-engineering.md](deep-dive/memory-engineering.md) | Memory Engineering (7 子系统/4 类型/提取/整固/同步/缓存稳定性/安全) |
